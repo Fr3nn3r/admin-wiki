@@ -1,0 +1,9 @@
+/wiki/
+/sources/
+/index.md
+/log.md
+/inbox/
+.env*
+__pycache__/
+.obsidian/
+.DS_Store
